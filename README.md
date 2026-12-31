@@ -16,6 +16,14 @@ I'm a student and aspiring network engineer passionate about programming, proble
 - 🎯 Always learning and improving every day
 
 ---
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github,vscode,idea" />
+</p>
+
+
+---
 
 ## 📊 GitHub Stats
 
